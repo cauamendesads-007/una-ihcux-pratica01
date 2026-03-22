@@ -1,0 +1,103 @@
+Microsoft Windows [versão 10.0.19045.6466]
+(c) Microsoft Corporation. Todos os direitos reservados.
+
+C:\Users\PC_Caua>cd Desktop
+
+C:\Users\PC_Caua\Desktop>mkdir laboratorios-ihcux
+Já existe uma subpasta ou um arquivo laboratorios-ihcux.
+
+C:\Users\PC_Caua\Desktop>dir
+ O volume na unidade C não tem nome.
+ O Número de Série do Volume é 9DAC-BD20
+
+ Pasta de C:\Users\PC_Caua\Desktop
+
+22/03/2026  16:41    <DIR>          .
+22/03/2026  16:41    <DIR>          ..
+18/03/2026  20:02             2.487 Comet.lnk
+30/12/2025  07:10             2.239 Discord.lnk
+30/12/2025  10:57             2.429 Excel.lnk
+16/01/2026  23:26             2.392 Feioplay - Chrome.lnk
+03/03/2026  22:08             1.630 Instalar Kaspersky Free versão 21.24.8.522.lnk
+22/03/2026  16:43    <DIR>          laboratorios-ihcux
+30/12/2025  03:33             1.427 Microsoft Teams.lnk
+30/12/2025  10:57             2.432 PowerPoint.lnk
+10/01/2026  14:41             2.015 PUBG MOBILE.lnk
+10/01/2026  14:32             2.047 Shadow Fight 3.lnk
+30/12/2025  10:57             2.483 Word.lnk
+              10 arquivo(s)         21.581 bytes
+               3 pasta(s)   12.481.576.960 bytes disponíveis
+
+C:\Users\PC_Caua\Desktop>cd  laboratorios-ihcux
+
+C:\Users\PC_Caua\Desktop\laboratorios-ihcux>dir
+ O volume na unidade C não tem nome.
+ O Número de Série do Volume é 9DAC-BD20
+
+ Pasta de C:\Users\PC_Caua\Desktop\laboratorios-ihcux
+
+22/03/2026  16:43    <DIR>          .
+22/03/2026  16:43    <DIR>          ..
+22/03/2026  16:43    <DIR>          aula01
+22/03/2026  16:43    <DIR>          aula02
+               0 arquivo(s)              0 bytes
+               4 pasta(s)   12.481.433.600 bytes disponíveis
+
+C:\Users\PC_Caua\Desktop\laboratorios-ihcux>cd ..
+
+C:\Users\PC_Caua\Desktop>cd ..
+
+C:\Users\PC_Caua>dir Documentos
+ O volume na unidade C não tem nome.
+ O Número de Série do Volume é 9DAC-BD20
+
+ Pasta de C:\Users\PC_Caua
+
+Arquivo não encontrado
+
+C:\Users\PC_Caua>dir
+ O volume na unidade C não tem nome.
+ O Número de Série do Volume é 9DAC-BD20
+
+ Pasta de C:\Users\PC_Caua
+
+15/03/2026  23:51    <DIR>          .
+15/03/2026  23:51    <DIR>          ..
+03/01/2026  16:23             6.579 -1.14-windows.xml
+12/02/2026  15:24    <DIR>          .android
+30/12/2025  03:03    <DIR>          3D Objects
+30/12/2025  03:03    <DIR>          Contacts
+22/03/2026  16:41    <DIR>          Desktop
+16/02/2026  10:37    <DIR>          Documents
+21/03/2026  17:59    <DIR>          Downloads
+30/12/2025  03:03    <DIR>          Favorites
+30/12/2025  03:03    <DIR>          Links
+30/12/2025  03:03    <DIR>          Music
+30/12/2025  03:04    <DIR>          OneDrive
+17/03/2026  21:50    <DIR>          Pictures
+30/12/2025  03:03    <DIR>          Saved Games
+30/12/2025  03:04    <DIR>          Searches
+16/02/2026  14:58    <DIR>          Videos
+               1 arquivo(s)          6.579 bytes
+              16 pasta(s)   12.483.207.168 bytes disponíveis
+
+C:\Users\PC_Caua>cd Documents
+
+C:\Users\PC_Caua\Documents>mkdir Projetos
+
+C:\Users\PC_Caua\Documents>cd Projetos
+
+C:\Users\PC_Caua\Documents\Projetos>mkdir Exercicios
+
+C:\Users\PC_Caua\Documents\Projetos>cd Exercicios
+
+C:\Users\PC_Caua\Documents\Projetos\Exercicios>mkdir logica
+
+C:\Users\PC_Caua\Documents\Projetos\Exercicios>cd logica
+
+C:\Users\PC_Caua\Documents\Projetos\Exercicios\logica>cd .. C:\Users\PC_Caua\Documents\Projetos
+A sintaxe do nome do arquivo, do nome do diretório ou do rótulo do volume está incorreta.
+
+C:\Users\PC_Caua\Documents\Projetos\Exercicios\logica>cd C:\Users\PC_Caua\Documents\Projetos
+
+C:\Users\PC_Caua\Documents\Projetos>
